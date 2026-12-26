@@ -2,11 +2,11 @@
   "schema": 1,
   "product": "绵羊桌宠",
   "github_repo": "SUIXIN-1111/sheep-pet-anims",
-  "library_version": "2026.12.23.1",
-  "library_content_sha256": "30a3a7f62ea98b0ae98fd29cd168e76d9c05c02405794cbb20502ca32bceec18",
-  "updated_at": "2026-12-23 21:16:38",
-  "total_count": 19,
-  "total_size": 41792826,
+  "library_version": "2026.12.26.1",
+  "library_content_sha256": "5cbaf51c2244e304711185b16ef37ac5612e6c5c4d9c081b3a7ec132421994c5",
+  "updated_at": "2026-12-26 11:10:54",
+  "total_count": 23,
+  "total_size": 44635514,
   "index_url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/anim_index.json",
   "index_urls": [
     "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/anim_index.json",
@@ -214,24 +214,64 @@
       "updated_at": "2026-12-23 21:16:38"
     },
     {
+      "id": "sheep.idle.clip_01_5d625f45",
+      "title": "下边吸附待机01",
+      "name": "下边吸附待机01",
+      "category": "idle",
+      "target_dir": "动画素材/绵绵/待机/下边吸附待机01",
+      "version": "1.0.0",
+      "content_sha256": "b3ccb1f69b02805513917cd4251aa9eeca8f1db8d031755cf5ed5289e200f2d6",
+      "file": "packs/sheep.idle.clip_01_5d625f45.zip",
+      "url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.idle.clip_01_5d625f45.zip",
+      "urls": [
+        "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/packs/sheep.idle.clip_01_5d625f45.zip",
+        "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.idle.clip_01_5d625f45.zip"
+      ],
+      "size": 623374,
+      "sha256": "8c03cece360061e197f3fcd0308f31397929bafa409c629efc0c0629987063f0",
+      "file_count": 33,
+      "frame_count": 33,
+      "updated_at": "2026-12-26 11:10:54"
+    },
+    {
       "id": "sheep.meta.manifest",
       "title": "绵绵动作清单配置 (manifest.json)",
       "name": "绵绵动作清单配置 (manifest.json)",
       "category": "meta",
       "target_dir": "动画素材/绵绵/manifest.json",
-      "version": "1.0.0",
-      "content_sha256": "763eaeb153d92b4b85496bf2c5a63503089c5518186339f3b4c44b8f88888657",
+      "version": "1.0.1",
+      "content_sha256": "b015aa0fb2d4583de1141b0fc6208c0a9ce58ce41f8ca8d8a553543f51232a2f",
       "file": "packs/sheep.meta.manifest.zip",
       "url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.meta.manifest.zip",
       "urls": [
         "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/packs/sheep.meta.manifest.zip",
         "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.meta.manifest.zip"
       ],
-      "size": 2137,
-      "sha256": "e9dc8f7e9dd61efbabf84ff3d53772f0eab6b9d5e30c362c2694e9e057ead8ae",
+      "size": 2254,
+      "sha256": "bbcbe4c485d91054e5c6e1eb5b2b9901286d226a9318002651886b9d35f6671f",
       "file_count": 1,
       "frame_count": 0,
-      "updated_at": "2026-12-23 21:16:38"
+      "updated_at": "2026-12-26 11:10:54"
+    },
+    {
+      "id": "sheep.perf.eat.clip_01_94dafbc3",
+      "title": "喝可乐01",
+      "name": "喝可乐01",
+      "category": "perf",
+      "target_dir": "动画素材/绵绵/表演/吃/喝可乐01",
+      "version": "1.0.0",
+      "content_sha256": "bfab2e2a875bc3c51fc312b3bf520537c4bc248b04fd68deb45ca9cbb930f746",
+      "file": "packs/sheep.perf.eat.clip_01_94dafbc3.zip",
+      "url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.perf.eat.clip_01_94dafbc3.zip",
+      "urls": [
+        "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/packs/sheep.perf.eat.clip_01_94dafbc3.zip",
+        "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.perf.eat.clip_01_94dafbc3.zip"
+      ],
+      "size": 1742476,
+      "sha256": "109053298a198a6be0f39a7e18526320372582b16a2b483749836543656d7b36",
+      "file_count": 73,
+      "frame_count": 73,
+      "updated_at": "2026-12-26 11:10:54"
     },
     {
       "id": "sheep.perf.eat.eat_cake_caught",
@@ -352,6 +392,46 @@
       "file_count": 49,
       "frame_count": 49,
       "updated_at": "2026-12-23 21:16:38"
+    },
+    {
+      "id": "sheep.trans.clip_01_5269979b",
+      "title": "下边吸附-站立01",
+      "name": "下边吸附-站立01",
+      "category": "trans",
+      "target_dir": "动画素材/绵绵/衔接动画/下边吸附-站立01",
+      "version": "1.0.0",
+      "content_sha256": "62c186d17a4a0e4a53a6d197d61285a39e5fc12a9ae33b67a6ffd2b61d2d3238",
+      "file": "packs/sheep.trans.clip_01_5269979b.zip",
+      "url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.trans.clip_01_5269979b.zip",
+      "urls": [
+        "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/packs/sheep.trans.clip_01_5269979b.zip",
+        "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.trans.clip_01_5269979b.zip"
+      ],
+      "size": 177653,
+      "sha256": "abd036ebe9808ab368c08b54191f8c4f2474d220dd81b43e89dc822c4c826759",
+      "file_count": 9,
+      "frame_count": 9,
+      "updated_at": "2026-12-26 11:10:54"
+    },
+    {
+      "id": "sheep.trans.clip_01_d659b1c0",
+      "title": "站立-下边吸附01",
+      "name": "站立-下边吸附01",
+      "category": "trans",
+      "target_dir": "动画素材/绵绵/衔接动画/站立-下边吸附01",
+      "version": "1.0.0",
+      "content_sha256": "9dfe54e213bd63d6d31a70d1f4f7a175f57b2f4a3d4d16b31c57290b243cc858",
+      "file": "packs/sheep.trans.clip_01_d659b1c0.zip",
+      "url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.trans.clip_01_d659b1c0.zip",
+      "urls": [
+        "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/packs/sheep.trans.clip_01_d659b1c0.zip",
+        "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/packs/sheep.trans.clip_01_d659b1c0.zip"
+      ],
+      "size": 299068,
+      "sha256": "8cbee57913e86531cbc6a9c547c481a2f17dcdf88bbc82a2188570e8c387f279",
+      "file_count": 14,
+      "frame_count": 14,
+      "updated_at": "2026-12-26 11:10:54"
     },
     {
       "id": "sheep.trans.sit_to_stand_01",
